@@ -54,3 +54,4 @@
   - [代码规范](https://github.com/kkswarm/kk-robot-swarm/wiki/代码规范)
   - [matlab文件说明](https://github.com/kkswarm/kk-robot-swarm/wiki/matlab文件说明)
   - [后续计划](https://github.com/kkswarm/kk-robot-swarm/wiki/后续计划)
+  - [完整wiki](https://wiki.amovlab.com/public/misaro-doc/)
